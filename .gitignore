@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+rafeek.db*
+.streamlit/secrets.toml
+tests/shots/
